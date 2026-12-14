@@ -1,3 +1,8 @@
+# Integrantes del grupo
+    *Tomás Konig
+    *Jose Estay
+    *Alexis Oyarzun
+    
 # BodegaYa
 
 Gestor de inventario y marketplace para bodegas de barrio con pedidos por WhatsApp.
