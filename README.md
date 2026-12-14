@@ -1,6 +1,6 @@
 # Integrantes del grupo
     *Tomás Konig
-    *Jose Estay
+    *José Estay
     *Alexis Oyarzun
     
 # BodegaYa
