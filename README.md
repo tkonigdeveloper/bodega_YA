@@ -67,3 +67,29 @@ front/src
 
 Las páginas solo llaman a `services/bff.js`, que tiene una función por endpoint del contrato (`docs/contrato-api.md`).
 Con `VITE_USE_MOCK=true` responde el mock con la misma forma que la API; con `false` usa axios contra `VITE_API_URL` y envía el token en `Authorization: Bearer <token>`.
+
+## Hito 3 · Desarrollo Backend
+
+API REST en `back/` hecha con Express y PostgreSQL (`pg`).
+
+### Cómo correrlo
+
+```bash
+psql -U postgres -f back/script.sql
+cd back
+npm install
+cp .env.example .env
+npm run dev
+```
+
+### Rutas privadas
+
+Las rutas privadas usan el middleware `verificarToken` (`middlewares/auth.js`), que valida el header `Authorization: Bearer <token>` y deja el vendedor en `req.user`. Login y registro validan sus campos con los middlewares de `middlewares/validaciones.js`.
+
+### Tests
+
+Con la base de datos creada desde `script.sql`:
+
+```bash
+npm test
+```
